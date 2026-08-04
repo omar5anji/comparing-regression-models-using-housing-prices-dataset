@@ -8,5 +8,5 @@ Model-A: RFR — 0.81 R2 , 50000 RMSE
 Model-B: LR — 0.61 R2 , 71000 RMSE        
 
 ## Files
-- `CODE.ipnyb` — full analysis and model
+- `CODE.ipynb` — full analysis and model
 - `housing.csv` — dataset
